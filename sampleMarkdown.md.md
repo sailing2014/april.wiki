@@ -142,12 +142,12 @@
 * 引用内部文件
 
     ```
-    [Git Tutorial](git/README.md)
+    [Gitlab Tutorial](gitlab-tutorial)
     ```
     
     * 展现
     
-        [Git Tutorial](git/README.md)
+        [Git Tutorial](gitlab-tutorial)
 
 ---
 
