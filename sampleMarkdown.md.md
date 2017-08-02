@@ -156,12 +156,12 @@
 * 格式：`![名称，描述 or 空](图片URL或文件路径)`
     
     ```
-    ![GitLab Logo](https://dev.clever-rock.com/gitlab/help/markdown/img/logo.png)
+    ![GitLab Logo](Web-API-Guideline/7E545F8DD485.jpg)
     ```
     
     * 展现
     
-        ![GitLab Logo](https://dev.clever-rock.com/gitlab/help/markdown/img/logo.png)
+        ![GitLab Logo](https://github.com/sailing2014/Web-API-Guideline/blob/master/7E545F8DD485.jpg)
 ---
 
 ## 换行 - Line Breaks
