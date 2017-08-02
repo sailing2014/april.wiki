@@ -49,4 +49,4 @@ GitLab 是一个开源代码及其项目管理系统。
 
 * Markdown 示例: [sampleMarkdown.md](sampleMarkdown.md)
 
-[Markdown]: https://dev.clever-rock.com/gitlab/help/markdown/markdown.md
+[Markdown]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md
