@@ -1,7 +1,7 @@
 # GitLab Markdwon Sample
 
 *请注意，此常用 Markdown 格式示例中，除包括标准 Markdown 格式外，还包括 GitLab 扩展格式。*  
-*更多格式请参考：[GitLab Markdown Format](https://git.dev.qiwo.co/help/markdown/markdown.md)。*
+*更多格式请参考：[GitLab Markdown Format](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)。*
 
 ## Table of Contents
 
